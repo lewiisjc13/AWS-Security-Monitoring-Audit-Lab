@@ -205,7 +205,7 @@ The main detection scenario focused on public SSH exposure.
 
 ## Detections
 
-The `detections/` folder contains individual write-ups for each security detection or monitoring control implemented during the lab. Each file documents the detection objective, AWS services used, trigger logic, test performed, evidence captured, and security value.
+The [detections](detections/) folder contains individual write-ups for each security detection or monitoring control implemented during the lab. Each file documents the detection objective, AWS services used, trigger logic, test performed, evidence captured, and security value.
 
 Implemented detections include:
 
