@@ -292,19 +292,6 @@ Review other security groups in the account for public SSH exposure.
 | CloudTrail security group ingress event | [View screenshot](../screenshots/AuthorizeSecurityGroupIngress.png) |
 | AWS Config noncompliant resource | [View screenshot](../screenshots/Noncompliant-ssh-resource.png) |
 | Remediation / compliance restored | [View screenshot](../screenshots/Remediation-for-compliance.png) |
-```
-
-supporting screenshots:
-
-```text
-
-| EventBridge security group rule event pattern | [View event pattern](../scripts/event-pattern.json) |
-| SNS topic confirmed for email alerts | [View screenshot](../screenshots/sns-topic-confirmed.png)
-| GuardDuty sample findings list | [View screenshot](../screenshots/GuardDuty-sample-findings.png) |
-| GuardDuty sample finding details | [View screenshot](../screenshots/GuardDuty-sample-finding-details.png) |
-| IAM Access Analyzer active finding | [View screenshot](../screenshots/iam-analyzer-active-finding.png) |
-
-```
 
 ---
 
@@ -320,11 +307,11 @@ AWS Config validated the noncompliant resource state.
 CloudTrail confirmed remediation activity.
 ```
 
-Key takeaway:
+## Key takeaway:
 
-```text
+
 Event detection and compliance monitoring solve different problems. EventBridge showed that a change occurred, while AWS Config confirmed whether the resulting configuration violated the security baseline.
-```
+
 
 ---
 
@@ -348,8 +335,7 @@ Send CloudTrail logs to a centralized log archive account
 
 Lab status: **Completed**
 
-Outcome:
+**Outcome**:
 
-```text
+
 Public SSH exposure was successfully detected, investigated, remediated, and validated using AWS-native security services.
-```
